@@ -24,7 +24,7 @@ import { join, resolve } from "node:path";
 // then a small harvest that finally outgrows the railing — pride that
 // arrives by standing still and looking, not by announcing itself.
 const LINE =
-  "Nine summers she hauled the dented watering can up four flights; this June her tomatoes outgrew the balcony railing, and she stood there a long time, just looking at them.";
+  "Nine summers she hauled the dented watering can up four flights; this June her tomatoes outgrew the balcony railing, and she stood there, hands on her hips, just looking at them.";
 
 const GATE_MIN = 1;
 const GATE_MAX = 240;
